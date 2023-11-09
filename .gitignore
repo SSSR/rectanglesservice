@@ -6,3 +6,5 @@
 /RectangleService.Models/obj
 /RectangleService.WebApi/bin
 /RectangleService.WebApi/obj
+/RectangleService.Tests/bin
+/RectangleService.Tests/obj

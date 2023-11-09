@@ -5,11 +5,13 @@ VisualStudioVersion = 17.7.34221.43
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RectangleService.BL", "RectangleService.Core_\RectangleService.BL.csproj", "{2D162B71-7D30-48F6-98A1-25CD0D070D33}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RectangleService.Interfaces", "RectangleService.Interfaces\RectangleService.Interfaces.csproj", "{70310875-3168-47C1-B7C5-9E4CDA767257}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RectangleService.Interfaces", "RectangleService.Interfaces\RectangleService.Interfaces.csproj", "{70310875-3168-47C1-B7C5-9E4CDA767257}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RectangleService.Models", "RectangleService.Models\RectangleService.Models.csproj", "{03FC9742-47F5-4392-9281-FE54D1D1F52A}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RectangleService.Models", "RectangleService.Models\RectangleService.Models.csproj", "{03FC9742-47F5-4392-9281-FE54D1D1F52A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RectangleService.WebApi", "RectangleService.WebApi\RectangleService.WebApi.csproj", "{C3F73937-D91E-4447-9AEB-389F1492C9C2}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RectangleService.WebApi", "RectangleService.WebApi\RectangleService.WebApi.csproj", "{C3F73937-D91E-4447-9AEB-389F1492C9C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RectangleService.Tests", "RectangleService.Tests\RectangleService.Tests.csproj", "{ADD56234-F595-4909-9D17-7127F8C51088}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{C3F73937-D91E-4447-9AEB-389F1492C9C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C3F73937-D91E-4447-9AEB-389F1492C9C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C3F73937-D91E-4447-9AEB-389F1492C9C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADD56234-F595-4909-9D17-7127F8C51088}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADD56234-F595-4909-9D17-7127F8C51088}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADD56234-F595-4909-9D17-7127F8C51088}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADD56234-F595-4909-9D17-7127F8C51088}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
